@@ -1,7 +1,7 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Blank
+      App Icon Test
     </ion-title>
   </ion-toolbar>
 </ion-header>
@@ -9,12 +9,22 @@
 <ion-content [fullscreen]="true">
   <ion-header collapse="condense">
     <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
+      <ion-title size="large">App Icon Test</ion-title>
     </ion-toolbar>
   </ion-header>
 
   <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <strong>Test App Icon Changes</strong>
+    <p>Click a button to change the app icon</p>
+
+    <ion-button expand="block" (click)="setRedIcon()" color="danger">
+      Set Red Icon
+    </ion-button>
+
+    <ion-button expand="block" (click)="setBlueIcon()" color="primary">
+      Set Blue Icon
+    </ion-button>
+
+    <p *ngIf="currentIcon">Current icon: {{ currentIcon }}</p>
   </div>
 </ion-content>
